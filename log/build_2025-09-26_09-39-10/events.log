@@ -1,0 +1,179 @@
+[0.000000] (-) TimerEvent: {}
+[0.003397] (orientation_bot) JobQueued: {'identifier': 'orientation_bot', 'dependencies': OrderedDict()}
+[0.005941] (orientation_bot) JobStarted: {'identifier': 'orientation_bot'}
+[0.096569] (-) TimerEvent: {}
+[0.199384] (-) TimerEvent: {}
+[0.301292] (-) TimerEvent: {}
+[0.402696] (-) TimerEvent: {}
+[0.504138] (-) TimerEvent: {}
+[0.606351] (-) TimerEvent: {}
+[0.707783] (-) TimerEvent: {}
+[0.809511] (-) TimerEvent: {}
+[0.911599] (-) TimerEvent: {}
+[1.013360] (-) TimerEvent: {}
+[1.115293] (-) TimerEvent: {}
+[1.217246] (-) TimerEvent: {}
+[1.318638] (-) TimerEvent: {}
+[1.420317] (-) TimerEvent: {}
+[1.521842] (-) TimerEvent: {}
+[1.623787] (-) TimerEvent: {}
+[1.725464] (-) TimerEvent: {}
+[1.828220] (-) TimerEvent: {}
+[1.930483] (-) TimerEvent: {}
+[2.033167] (-) TimerEvent: {}
+[2.134507] (-) TimerEvent: {}
+[2.236022] (-) TimerEvent: {}
+[2.337802] (-) TimerEvent: {}
+[2.439249] (-) TimerEvent: {}
+[2.540637] (-) TimerEvent: {}
+[2.642703] (-) TimerEvent: {}
+[2.744391] (-) TimerEvent: {}
+[2.845919] (-) TimerEvent: {}
+[2.947612] (-) TimerEvent: {}
+[3.049301] (-) TimerEvent: {}
+[3.151371] (-) TimerEvent: {}
+[3.252708] (-) TimerEvent: {}
+[3.354260] (-) TimerEvent: {}
+[3.455899] (-) TimerEvent: {}
+[3.557120] (-) TimerEvent: {}
+[3.659225] (-) TimerEvent: {}
+[3.760833] (-) TimerEvent: {}
+[3.863821] (-) TimerEvent: {}
+[3.965650] (-) TimerEvent: {}
+[4.067327] (-) TimerEvent: {}
+[4.168742] (-) TimerEvent: {}
+[4.270880] (-) TimerEvent: {}
+[4.372289] (-) TimerEvent: {}
+[4.474093] (-) TimerEvent: {}
+[4.576005] (-) TimerEvent: {}
+[4.677278] (-) TimerEvent: {}
+[4.778640] (-) TimerEvent: {}
+[4.879854] (-) TimerEvent: {}
+[4.982450] (-) TimerEvent: {}
+[5.084022] (-) TimerEvent: {}
+[5.185357] (-) TimerEvent: {}
+[5.286770] (-) TimerEvent: {}
+[5.388564] (-) TimerEvent: {}
+[5.490194] (-) TimerEvent: {}
+[5.592022] (-) TimerEvent: {}
+[5.695583] (-) TimerEvent: {}
+[5.797215] (-) TimerEvent: {}
+[5.899136] (-) TimerEvent: {}
+[6.000638] (-) TimerEvent: {}
+[6.102574] (-) TimerEvent: {}
+[6.204819] (-) TimerEvent: {}
+[6.307837] (-) TimerEvent: {}
+[6.409473] (-) TimerEvent: {}
+[6.510361] (-) TimerEvent: {}
+[6.611602] (-) TimerEvent: {}
+[6.713168] (-) TimerEvent: {}
+[6.815576] (-) TimerEvent: {}
+[6.917961] (-) TimerEvent: {}
+[7.018983] (-) TimerEvent: {}
+[7.120249] (-) TimerEvent: {}
+[7.222332] (-) TimerEvent: {}
+[7.324460] (-) TimerEvent: {}
+[7.423418] (orientation_bot) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/orientation_bot', 'build', '--build-base', '/root/Projects/ROS/orientation-bot/build/orientation_bot/build', 'install', '--record', '/root/Projects/ROS/orientation-bot/build/orientation_bot/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/Projects/ROS/orientation-bot/src/orientation_bot', 'env': {'DEX2OATBOOTCLASSPATH': '/apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/framework-graphics.jar:/system/framework/framework-location.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/knoxsdk.jar:/system/framework/framework-nfc.jar:/system_ext/framework/mediatek-common.jar:/system_ext/framework/mediatek-framework.jar:/system_ext/framework/mediatek-ims-base.jar:/apex/com.android.i18n/javalib/core-icu4j.jar', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'root', 'EXTERNAL_STORAGE': '/sdcard', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/root/Projects/ROS/orientation-bot/src/orientation_bot', 'ROS_PYTHON_VERSION': '3', 'BOOTCLASSPATH': '/apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/framework-graphics.jar:/system/framework/framework-location.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/knoxsdk.jar:/system/framework/framework-nfc.jar:/system_ext/framework/mediatek-common.jar:/system_ext/framework/mediatek-framework.jar:/system_ext/framework/mediatek-ims-base.jar:/apex/com.android.i18n/javalib/core-icu4j.jar:/apex/com.android.adservices/javalib/framework-adservices.jar:/apex/com.android.adservices/javalib/framework-sdksandbox.jar:/apex/com.android.appsearch/javalib/framework-appsearch.jar:/apex/com.android.btservices/javalib/framework-bluetooth.jar:/apex/com.android.configinfrastructure/javalib/framework-configinfrastructure.jar:/apex/com.android.conscrypt/javalib/conscrypt.jar:/apex/com.android.devicelock/javalib/framework-devicelock.jar:/apex/com.android.healthfitness/javalib/framework-healthfitness.jar:/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar:/apex/com.android.media/javalib/updatable-media.jar:/apex/com.android.mediaprovider/javalib/framework-mediaprovider.jar:/apex/com.android.mediaprovider/javalib/framework-pdf.jar:/apex/com.android.mediaprovider/javalib/framework-pdf-v.jar:/apex/com.android.mediaprovider/javalib/framework-photopicker.jar:/apex/com.android.ondevicepersonalization/javalib/framework-ondevicepersonalization.jar:/apex/com.android.os.statsd/javalib/framework-statsd.jar:/apex/com.android.permission/javalib/framework-permission.jar:/apex/com.android.permission/javalib/framework-permission-s.jar:/apex/com.android.profiling/javalib/framework-profiling.jar:/apex/com.android.scheduling/javalib/framework-scheduling.jar:/apex/com.android.sdkext/javalib/framework-sdkextensions.jar:/apex/com.android.tethering/javalib/framework-connectivity.jar:/apex/com.android.tethering/javalib/framework-connectivity-t.jar:/apex/com.android.tethering/javalib/framework-tethering.jar:/apex/com.android.uwb/javalib/framework-uwb.jar:/apex/com.android.virt/javalib/framework-virtualization.jar:/apex/com.android.wifi/javalib/framework-wifi.jar:/apex/com.samsung.android.lifeguard/javalib/framework-lifeguard.jar:/apex/com.samsung.android.shell/javalib/framework-samsung-shell.jar', 'COLORTERM': 'truecolor', 'TMPDIR': '/tmp', 'ROS_DISTRO': 'jazzy', 'PULSE_SERVER': '127.0.0.1', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ANDROID_DATA': '/data', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games:/data/data/com.termux/files/usr/bin:/system/bin:/system/xbin', 'ANDROID_I18N_ROOT': '/apex/com.android.i18n', 'ANDROID_ROOT': '/system', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ANDROID_TZDATA_ROOT': '/apex/com.android.tzdata', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/root/Projects/ROS/orientation-bot/build/orientation_bot', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/root/Projects/ROS/orientation-bot/build/orientation_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'MOZ_FAKE_NO_SANDBOX': '1', 'ANDROID_ART_ROOT': '/apex/com.android.art', 'COLCON': '1'}, 'shell': False}
+[7.444105] (-) TimerEvent: {}
+[7.549677] (-) TimerEvent: {}
+[7.651092] (-) TimerEvent: {}
+[7.752184] (-) TimerEvent: {}
+[7.853501] (-) TimerEvent: {}
+[7.954843] (-) TimerEvent: {}
+[8.056663] (-) TimerEvent: {}
+[8.158111] (-) TimerEvent: {}
+[8.259354] (-) TimerEvent: {}
+[8.360733] (-) TimerEvent: {}
+[8.461985] (-) TimerEvent: {}
+[8.564006] (-) TimerEvent: {}
+[8.665678] (-) TimerEvent: {}
+[8.767622] (-) TimerEvent: {}
+[8.869490] (-) TimerEvent: {}
+[8.970909] (-) TimerEvent: {}
+[9.072790] (-) TimerEvent: {}
+[9.174688] (-) TimerEvent: {}
+[9.275923] (-) TimerEvent: {}
+[9.377929] (-) TimerEvent: {}
+[9.479725] (-) TimerEvent: {}
+[9.581676] (-) TimerEvent: {}
+[9.682934] (-) TimerEvent: {}
+[9.784400] (-) TimerEvent: {}
+[9.886119] (-) TimerEvent: {}
+[9.987553] (-) TimerEvent: {}
+[10.088963] (-) TimerEvent: {}
+[10.190200] (-) TimerEvent: {}
+[10.275283] (orientation_bot) StdoutLine: {'line': b'running egg_info\n'}
+[10.279626] (orientation_bot) StdoutLine: {'line': b'creating ../../build/orientation_bot/orientation_bot.egg-info\n'}
+[10.290505] (-) TimerEvent: {}
+[10.392723] (-) TimerEvent: {}
+[10.473870] (orientation_bot) StdoutLine: {'line': b'writing ../../build/orientation_bot/orientation_bot.egg-info/PKG-INFO\n'}
+[10.478074] (orientation_bot) StdoutLine: {'line': b'writing dependency_links to ../../build/orientation_bot/orientation_bot.egg-info/dependency_links.txt\n'}
+[10.480217] (orientation_bot) StdoutLine: {'line': b'writing requirements to ../../build/orientation_bot/orientation_bot.egg-info/requires.txt\n'}
+[10.482825] (orientation_bot) StdoutLine: {'line': b'writing top-level names to ../../build/orientation_bot/orientation_bot.egg-info/top_level.txt\n'}
+[10.484797] (orientation_bot) StdoutLine: {'line': b"writing manifest file '../../build/orientation_bot/orientation_bot.egg-info/SOURCES.txt'\n"}
+[10.492946] (-) TimerEvent: {}
+[10.593949] (-) TimerEvent: {}
+[10.695098] (-) TimerEvent: {}
+[10.796167] (-) TimerEvent: {}
+[10.898147] (-) TimerEvent: {}
+[10.912362] (orientation_bot) StdoutLine: {'line': b"reading manifest file '../../build/orientation_bot/orientation_bot.egg-info/SOURCES.txt'\n"}
+[10.928287] (orientation_bot) StdoutLine: {'line': b"writing manifest file '../../build/orientation_bot/orientation_bot.egg-info/SOURCES.txt'\n"}
+[10.934076] (orientation_bot) StdoutLine: {'line': b'running build\n'}
+[10.937526] (orientation_bot) StdoutLine: {'line': b'running build_py\n'}
+[10.940179] (orientation_bot) StdoutLine: {'line': b'creating /root/Projects/ROS/orientation-bot/build/orientation_bot/build\n'}
+[10.941515] (orientation_bot) StdoutLine: {'line': b'creating /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib\n'}
+[10.944080] (orientation_bot) StdoutLine: {'line': b'creating /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib/orientation_bot\n'}
+[10.945315] (orientation_bot) StdoutLine: {'line': b'copying orientation_bot/__init__.py -> /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib/orientation_bot\n'}
+[10.948214] (orientation_bot) StdoutLine: {'line': b'copying orientation_bot/accel_listener.py -> /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib/orientation_bot\n'}
+[10.955506] (orientation_bot) StdoutLine: {'line': b'running install\n'}
+[10.986084] (orientation_bot) StdoutLine: {'line': b'running install_lib\n'}
+[10.998428] (-) TimerEvent: {}
+[11.100178] (-) TimerEvent: {}
+[11.198083] (orientation_bot) StdoutLine: {'line': b'creating /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot\n'}
+[11.200367] (-) TimerEvent: {}
+[11.202003] (orientation_bot) StdoutLine: {'line': b'copying /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib/orientation_bot/__init__.py -> /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot\n'}
+[11.207239] (orientation_bot) StdoutLine: {'line': b'copying /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib/orientation_bot/accel_listener.py -> /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot\n'}
+[11.217335] (orientation_bot) StdoutLine: {'line': b'byte-compiling /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot/__init__.py to __init__.cpython-312.pyc\n'}
+[11.224640] (orientation_bot) StdoutLine: {'line': b'byte-compiling /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot/accel_listener.py to accel_listener.cpython-312.pyc\n'}
+[11.231801] (orientation_bot) StdoutLine: {'line': b'running install_data\n'}
+[11.238266] (orientation_bot) StdoutLine: {'line': b'creating /root/Projects/ROS/orientation-bot/install/orientation_bot/share/ament_index\n'}
+[11.239533] (orientation_bot) StdoutLine: {'line': b'creating /root/Projects/ROS/orientation-bot/install/orientation_bot/share/ament_index/resource_index\n'}
+[11.241260] (orientation_bot) StdoutLine: {'line': b'creating /root/Projects/ROS/orientation-bot/install/orientation_bot/share/ament_index/resource_index/packages\n'}
+[11.243467] (orientation_bot) StdoutLine: {'line': b'copying resource/orientation_bot -> /root/Projects/ROS/orientation-bot/install/orientation_bot/share/ament_index/resource_index/packages\n'}
+[11.247053] (orientation_bot) StdoutLine: {'line': b'copying package.xml -> /root/Projects/ROS/orientation-bot/install/orientation_bot/share/orientation_bot\n'}
+[11.250356] (orientation_bot) StdoutLine: {'line': b'running install_egg_info\n'}
+[11.300664] (-) TimerEvent: {}
+[11.402846] (-) TimerEvent: {}
+[11.481494] (orientation_bot) StdoutLine: {'line': b'Copying ../../build/orientation_bot/orientation_bot.egg-info to /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot-0.0.0-py3.12.egg-info\n'}
+[11.503129] (-) TimerEvent: {}
+[11.524830] (orientation_bot) StdoutLine: {'line': b'running install_scripts\n'}
+[11.603536] (-) TimerEvent: {}
+[11.704821] (-) TimerEvent: {}
+[11.806337] (-) TimerEvent: {}
+[11.908453] (-) TimerEvent: {}
+[12.009725] (-) TimerEvent: {}
+[12.111152] (-) TimerEvent: {}
+[12.213053] (-) TimerEvent: {}
+[12.314581] (-) TimerEvent: {}
+[12.416137] (-) TimerEvent: {}
+[12.517361] (-) TimerEvent: {}
+[12.618674] (-) TimerEvent: {}
+[12.720751] (-) TimerEvent: {}
+[12.822273] (-) TimerEvent: {}
+[12.923881] (-) TimerEvent: {}
+[13.025731] (-) TimerEvent: {}
+[13.126958] (-) TimerEvent: {}
+[13.228785] (-) TimerEvent: {}
+[13.330638] (-) TimerEvent: {}
+[13.432631] (-) TimerEvent: {}
+[13.534051] (-) TimerEvent: {}
+[13.585806] (orientation_bot) StdoutLine: {'line': b"writing list of installed files to '/root/Projects/ROS/orientation-bot/build/orientation_bot/install.log'\n"}
+[13.634406] (-) TimerEvent: {}
+[13.741048] (-) TimerEvent: {}
+[13.843734] (-) TimerEvent: {}
+[13.857411] (orientation_bot) CommandEnded: {'returncode': 0}
+[13.943999] (-) TimerEvent: {}
+[14.047935] (-) TimerEvent: {}
+[14.148345] (orientation_bot) JobEnded: {'identifier': 'orientation_bot', 'rc': 0}
+[14.163057] (-) TimerEvent: {}
+[14.164010] (-) EventReactorShutdown: {}

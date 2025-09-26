@@ -1,0 +1,35 @@
+[7.435s] Invoking command in '/root/Projects/ROS/orientation-bot/src/orientation_bot': PYTHONPATH=/root/Projects/ROS/orientation-bot/build/orientation_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/orientation_bot build --build-base /root/Projects/ROS/orientation-bot/build/orientation_bot/build install --record /root/Projects/ROS/orientation-bot/build/orientation_bot/install.log --single-version-externally-managed install_data
+[10.270s] running egg_info
+[10.274s] creating ../../build/orientation_bot/orientation_bot.egg-info
+[10.468s] writing ../../build/orientation_bot/orientation_bot.egg-info/PKG-INFO
+[10.472s] writing dependency_links to ../../build/orientation_bot/orientation_bot.egg-info/dependency_links.txt
+[10.474s] writing requirements to ../../build/orientation_bot/orientation_bot.egg-info/requires.txt
+[10.477s] writing top-level names to ../../build/orientation_bot/orientation_bot.egg-info/top_level.txt
+[10.478s] writing manifest file '../../build/orientation_bot/orientation_bot.egg-info/SOURCES.txt'
+[10.906s] reading manifest file '../../build/orientation_bot/orientation_bot.egg-info/SOURCES.txt'
+[10.927s] writing manifest file '../../build/orientation_bot/orientation_bot.egg-info/SOURCES.txt'
+[10.927s] running build
+[10.933s] running build_py
+[10.934s] creating /root/Projects/ROS/orientation-bot/build/orientation_bot/build
+[10.936s] creating /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib
+[10.938s] creating /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib/orientation_bot
+[10.939s] copying orientation_bot/__init__.py -> /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib/orientation_bot
+[10.942s] copying orientation_bot/accel_listener.py -> /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib/orientation_bot
+[10.949s] running install
+[10.980s] running install_lib
+[11.192s] creating /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot
+[11.195s] copying /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib/orientation_bot/__init__.py -> /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot
+[11.201s] copying /root/Projects/ROS/orientation-bot/build/orientation_bot/build/lib/orientation_bot/accel_listener.py -> /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot
+[11.211s] byte-compiling /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot/__init__.py to __init__.cpython-312.pyc
+[11.219s] byte-compiling /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot/accel_listener.py to accel_listener.cpython-312.pyc
+[11.226s] running install_data
+[11.232s] creating /root/Projects/ROS/orientation-bot/install/orientation_bot/share/ament_index
+[11.233s] creating /root/Projects/ROS/orientation-bot/install/orientation_bot/share/ament_index/resource_index
+[11.236s] creating /root/Projects/ROS/orientation-bot/install/orientation_bot/share/ament_index/resource_index/packages
+[11.237s] copying resource/orientation_bot -> /root/Projects/ROS/orientation-bot/install/orientation_bot/share/ament_index/resource_index/packages
+[11.241s] copying package.xml -> /root/Projects/ROS/orientation-bot/install/orientation_bot/share/orientation_bot
+[11.244s] running install_egg_info
+[11.476s] Copying ../../build/orientation_bot/orientation_bot.egg-info to /root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages/orientation_bot-0.0.0-py3.12.egg-info
+[11.519s] running install_scripts
+[13.580s] writing list of installed files to '/root/Projects/ROS/orientation-bot/build/orientation_bot/install.log'
+[13.854s] Invoked command in '/root/Projects/ROS/orientation-bot/src/orientation_bot' returned '0': PYTHONPATH=/root/Projects/ROS/orientation-bot/build/orientation_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/Projects/ROS/orientation-bot/install/orientation_bot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/orientation_bot build --build-base /root/Projects/ROS/orientation-bot/build/orientation_bot/build install --record /root/Projects/ROS/orientation-bot/build/orientation_bot/install.log --single-version-externally-managed install_data
